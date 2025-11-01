@@ -9,7 +9,7 @@
 สร้างไฟล์ `.env` ที่ ./root โปรเจกต์:
 
 ```
-VITE_API_BASE_URL=https://pawimai-drone-service.vercel.app
+VITE_API_BASE_URL=https://server-drone-66010474.vercel.app
 VITE_DRONE_ID=66010474
 ```
 
